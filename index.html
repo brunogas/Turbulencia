@@ -127,7 +127,9 @@
   </div>
 
 <script>
-const AWC_SIGMET = "https://aviationweather.gov/api/data/sigmet";
+const AWC_SIGMET =
+  "https://tubur.gasperin-b.workers.dev/?url=" +
+  encodeURIComponent("https://aviationweather.gov/api/data/sigmet?format=json");
 const statusEl = document.getElementById("status");
 const opsEl = document.getElementById("ops");
 const listEl = document.getElementById("list");
